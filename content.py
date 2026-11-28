@@ -826,6 +826,10 @@ LINK_PARTNERS = [
      "Autosleutel.nl levert reservesleutels en sleutelbehuizingen voor alle gangbare automerken."),
     ("plateauwagen kopen", "https://petersaanhangwagens.nl/product-categorie/aanhangwagens/plateauwagens/",
      "Peters Aanhangwagens verkoopt plateauwagens en andere aanhangwagens voor transport van voertuigen en materiaal."),
+    ("Fatbike kopen", "https://fatbikesbrabant.nl/",
+     "Fatbikes Brabant verkoopt elektrische fatbikes en accessoires."),
+    ("Heftruck cursus", "https://westpoort.nl/cursussen/heftruck/",
+     "Opleidingscentrum Westpoort verzorgt onder meer de heftruckcursus."),
 ]
 
 
