@@ -830,6 +830,8 @@ LINK_PARTNERS = [
      "Fatbikes Brabant verkoopt elektrische fatbikes en accessoires."),
     ("Heftruck cursus", "https://westpoort.nl/cursussen/heftruck/",
      "Opleidingscentrum Westpoort verzorgt onder meer de heftruckcursus."),
+    ("Tesla thuisbatterij", "https://thuisbatterijplaza.nl/tesla-powerwall/",
+     "Thuisbatterijplaza.nl geeft informatie en advies over thuisbatterijen, waaronder de Tesla Powerwall."),
 ]
 
 
