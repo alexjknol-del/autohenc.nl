@@ -832,6 +832,8 @@ LINK_PARTNERS = [
      "Opleidingscentrum Westpoort verzorgt onder meer de heftruckcursus."),
     ("Tesla thuisbatterij", "https://thuisbatterijplaza.nl/tesla-powerwall/",
      "Thuisbatterijplaza.nl geeft informatie en advies over thuisbatterijen, waaronder de Tesla Powerwall."),
+    ("autobruchem.nl", "https://autobruchem.nl/",
+     "Van Bruchem in Zwolle verkoopt occasions van Suzuki en andere merken en verzorgt onderhoud."),
 ]
 
 
